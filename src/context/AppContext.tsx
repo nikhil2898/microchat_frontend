@@ -11,8 +11,8 @@ import Cookies from "js-cookie";
 import axios from "axios";
 import toast, { Toaster } from "react-hot-toast";
 
-export const user_service = `http://3.25.59.247:5000`;
-export const chat_service = `http://3.25.59.247:5002`;
+export const user_service = `https://microchat-user-service.onrender.com`;
+export const chat_service = `https://microchat-chat-service.onrender.com`;
 
 export interface User {
   _id: string;
